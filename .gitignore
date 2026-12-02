@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.npy
+*.npz
+*.parquet
+*.csv
+outputs/
+data/
+.DS_Store
